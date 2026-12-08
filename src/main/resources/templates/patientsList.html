@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="webjars/bootstrap/5.1.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="webjars/bootstrap/5.1.1/js/bootstrap.min.js">
+    <title>patients List</title>
+</head>
+<body class="bg-light">
+<div class="card w-50 m-auto" >
+    <div class="card-header mt-3">
+        patients list
+    </div>
+    <div class="card-body">
+        <table class="table">
+            <thead>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Sick</th>
+                <th>Birth Date</th>
+                <th>Score</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:each = " p : ${patients}">
+                <td th:text = "${p.patientId}"></td>
+                <td th:text = "${p.name}"></td>
+                <td th:text = "${p.sick}"></td>
+                <td th:text = "${p.birthDate}"></td>
+                <td th:text = "${p.score}"></td>
+            </tr>
+            </tbody>
+
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>
